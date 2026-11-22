@@ -61,4 +61,4 @@ The library will pause the course during summer, but I will be available for som
 
 </details>
 
-Last updated: 2026-11-21T15:03:38.801307
+Last updated: 2026-11-22T15:01:20.428177
